@@ -5,7 +5,7 @@ title: Share.open
 
 The open() method allows a user to share a premade message via a social medium they choose. In other words, code specifies the message that will be sent and the user chooses to whom and the social medium through which the message will be sent. This shared message may contain text, one or more files, or both.
 
-Calling this method will return a promise that will fulfill or be rejected as soon as ther user successfully open the share action sheet or cancel/fail. Because of that, you will need to handle the rejection while necessary.
+Calling this method will return a promise that will fulfill or be rejected as soon as the user successfully open the share action sheet or cancel/fail. Because of that, you will need to handle the rejection while necessary.
 
 Using a promise implementation:
 
@@ -187,7 +187,7 @@ Structure used when the option `activityItemSources` is being used:
 
 | Name               |  Type  | Description                                                                                                                                                                                                                                                                                                                               |
 | :----------------- | :----: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| placeholderItem    | Object | An object to use as a placeholder for the actual data. This should comform to [ActivityItem](#activityitem) type.                                                                                                                                                                                                                         |
+| placeholderItem    | Object | An object to use as a placeholder for the actual data. This should conform to [ActivityItem](#activityitem) type.                                                                                                                                                                                                                         |
 | item               | Object | An object that contains the final data object to be acted on for each [activity types](#activitytype). This should be `{ [ActivityType]: ?ActivityItem }` .                                                                                                                                                                               |
 | subject            | Object | (optional) An object that contains a string to use as the contents of the subject field for each [activity types](#activitytype). This should be `{ [ActivityType]: string }` .                                                                                                                                                           |
 | dataTypeIdentifier | Object | (optional) An object that contains the UTI for the item for each [activity types](#activitytype). This should be `{ [ActivityType]: string }` . See [here](https://developer.apple.com/library/archive/documentation/FileManagement/Conceptual/understanding_utis/understand_utis_intro/understand_utis_intro.html) for more information. |
