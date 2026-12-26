@@ -31,7 +31,7 @@ export default (
     enableBase64ShareAndroid?: boolean;
     android?: string[];
     ios?: string[];
-  },
+  } = {},
 ) => {
   let manifestPath = './android/app/src/main/AndroidManifest.xml';
   if (config.android?.publishManifestPath) {
@@ -77,7 +77,7 @@ export default (
         ...config.ios,
         infoPlist: {
           ...config.ios?.infoPlist,
-          LSApplicationQueriesSchemes: [...getIOSQuerySchemes(config), ...(props?.ios ?? [])],
+          LSApplicationQueriesSchemes: [...getIOSQuerySchemes(config), ...(props.ios ?? [])],
         },
       },
     },
