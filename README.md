@@ -27,15 +27,14 @@ Configure you `app.config.ts` or `app.json` to use the permissions needed by the
           "fb",
           "instagram",
           "twitter",
-          "tiktoksharesdk",
+          "tiktoksharesdk"
         ],
         "android": [
           "com.facebook.katana",
           "com.instagram.android",
           "com.twitter.android",
-          "com.zhiliaoapp.musically",
-        ],
-        "enableBase64ShareAndroid": true
+          "com.zhiliaoapp.musically"
+        ]
       }
     ]
   ]
@@ -65,11 +64,7 @@ Configure you `app.config.ts` or `app.json` to use the permissions needed by the
 </queries>
 ```
 
-`enableBase64ShareAndroid` will take care of adding the permission to the AndroidManifest.xml.
-
-```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-```
+`enableBase64ShareAndroid` is an optional legacy setting that adds `WRITE_EXTERNAL_STORAGE` to the AndroidManifest.xml. Base64 attachments use app-specific cache storage, which does not require storage permissions on Android API 19 and later. Do not enable this option just to share base64 data on modern Android. See the [installation notes](https://react-native-share.github.io/react-native-share/docs/install).
 
 And prebuild the project with `expo prebuild`.
 
